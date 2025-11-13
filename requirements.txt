@@ -1,0 +1,26 @@
+# Python Requirements for Sports Betting and Financial Distress Analysis
+# Install with: pip install -r requirements.txt
+
+# Data manipulation
+pandas>=1.5.0
+numpy>=1.23.0
+
+# HTTP requests for downloading data
+requests>=2.28.0
+
+# Excel file handling (for bankruptcy data)
+openpyxl>=3.0.0
+
+# Data visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Statistical analysis
+scipy>=1.9.0
+statsmodels>=0.13.0
+
+# Geographic data (optional - for border analysis)
+# Uncomment if you want to work with shapefiles
+# geopandas>=0.12.0
+# shapely>=2.0.0
+# folium>=0.14.0

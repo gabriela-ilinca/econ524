@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (too large for git)
+data/raw/bankruptcy/*.xlsx
+data/raw/demographics/*.csv
+data/processed/*.csv
+
+# Keep directory structure but ignore large files
+!data/raw/sports_betting/sports_betting_legalization.csv
+
+# Output files
+output/tables/*.tex
+output/tables/*.csv
+output/figures/*.png
+output/figures/*.pdf
+
+# Keep empty directories
+!.gitkeep
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
